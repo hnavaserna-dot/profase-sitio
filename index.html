@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROFASE · Asesoría Contable, Legal y Fiscal</title>
+<meta name="description" content="PROFASE, Asesoría Contable, Legal y Fiscal desde 1990 en San Pedro Garza García, Nuevo León.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: formal y cálido; un despacho familiar de 1990 que da la cara.
+   IDEA: el equipo es la portada; la página es el directorio del despacho, con caras, áreas y cómo trabaja por dentro.
+   PICTURE: el equipo completo en la sala de juntas, a todo lo ancho, y el muro de retratos de la sesión 2026.
+   COLOUR and TYPE: azul PROFASE #1F3864 dominante, naranja #C65911 de acento, blanco; Archivo para títulos, Public Sans para texto.
+   LAYOUT: titular arriba y foto panorámica debajo; bandas a todo lo ancho, contenido a 1240px, todo apila en teléfono. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#F4F6FA,#0C1729);--surface:light-dark(#FFFFFF,#13213A);--ink:light-dark(#14213A,#E8EDF5);
+  --muted:light-dark(#4A5872,#A9B5C9);--line:light-dark(#DCE2EB,#263653);--navy-ink:light-dark(#1F3864,#DCE6F5);
+  --tint:light-dark(#FBF0E7,#2B2018);--tint-azul:light-dark(#E9EEF6,#1B2C4B);--orange-ink:light-dark(#A64B0A,#F2A26B);
+  --navy:#1F3864;--deep:#0F1F38;--orange:#C65911;--orange-btn:#B4500E;--sombra:0 10px 30px rgba(15,35,70,.10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Public Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Archivo',system-ui,sans-serif;font-stretch:90%;color:var(--navy-ink);text-wrap:balance}
+img{display:block;max-width:100%}
+a{color:var(--orange-ink)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
+.band{padding:clamp(52px,7vw,100px) 0}
+.eti{margin:0 0 10px;font-weight:700;font-size:15px;color:var(--orange-ink)}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 14px}
+.lead{font-size:18px;color:var(--muted);max-width:700px;margin:0}
+.tit{margin-bottom:clamp(28px,4vw,44px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;border:0;
+  background:var(--orange-btn);color:#fff;font:700 16px/1 'Public Sans',sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn:hover{background:#9A440B}
+.btn.sec{background:transparent;color:var(--navy-ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.sec:hover{background:var(--tint-azul)}
+
+.cab{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.cab-in{display:flex;align-items:center;gap:20px;min-height:70px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;background:#fff;border-radius:12px;padding:6px 10px 6px 6px;flex:none}
+.marca img{width:32px;height:36px}
+.wm b{display:block;font:700 22px/1 Arial,Helvetica,sans-serif;color:#1F3864;letter-spacing:.03em}
+.wm small{display:block;font-size:13px;line-height:1.2;color:#4A5872;margin-top:3px;font-weight:600}
+.menu{display:flex;gap:2px;margin-left:auto}
+.menu a{padding:11px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;flex:none}
+.menu a:hover{background:var(--tint);color:var(--orange-ink)}
+@media(max-width:940px){.cab-in{flex-wrap:wrap;gap:6px 12px;padding-block:8px}.cab .btn{margin-left:auto}
+  .menu{order:3;width:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}}
+@media(max-width:480px){.wm small{display:none}.cab .btn{padding:0 14px}}
+
+.hero{padding:clamp(36px,5vw,64px) 0 0;background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+.hero-txt{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(34px,4.8vw,58px);line-height:1.04;margin:0;letter-spacing:-.01em}
+.hero .lead{font-size:17.5px;margin-bottom:20px}
+.acc{display:flex;flex-wrap:wrap;gap:10px}
+.hero-foto{margin:clamp(26px,4vw,44px) auto 0;position:relative}
+.hero-foto img{width:100%;height:clamp(280px,44vw,580px);object-fit:cover;object-position:50% 48%;border-radius:22px}
+.hechos{position:relative;margin:-60px clamp(12px,4vw,56px) 0;background:var(--surface);border-radius:16px;box-shadow:var(--sombra);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.hechos div{padding:18px 22px}
+.hechos div+div{border-left:1px solid var(--line)}
+.hechos b{display:block;font:750 21px/1.2 'Archivo',sans-serif;font-stretch:90%;color:var(--navy-ink)}
+.hechos span{color:var(--muted);font-size:15px}
+@media(max-width:860px){.hero-txt{grid-template-columns:1fr}}
+@media(max-width:640px){.hechos{grid-template-columns:1fr;margin-top:-40px}.hechos div+div{border-left:0;border-top:1px solid var(--line)}.hechos div{padding:14px 18px}}
+
+#quienes{background:var(--surface)}
+.grupo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px}
+.g-cabeza{background:var(--navy);color:#E8EDF5;border-radius:20px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.g-cabeza h3{color:#fff;font-size:30px;line-height:1.1;margin:0}
+.g-cabeza p{margin:0;color:#D2DCEB}
+.g-cabeza .placa{background:#fff;border-radius:14px;padding:10px;width:max-content}
+.g-cabeza .placa img{width:54px;height:60px}
+.g-cabeza blockquote{margin:auto 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.2);font:600 19px/1.35 'Archivo',sans-serif;color:#fff}
+.g-hijas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.g-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
+.g-nombre{font:750 23px/1.1 'Archivo',sans-serif;font-stretch:90%;color:var(--navy-ink)}
+.g-card p{margin:2px 0 0}
+@media(max-width:900px){.grupo{grid-template-columns:1fr}}
+@media(max-width:560px){.g-hijas{grid-template-columns:1fr}}
+
+.servicios{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.srv{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s,border-color .2s}
+.srv:hover{border-color:color-mix(in srgb,var(--navy) 40%,var(--line));box-shadow:var(--sombra)}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--tint);color:var(--orange-ink);display:grid;place-items:center;margin-bottom:6px}
+.ico svg{width:26px;height:26px}
+.srv h3{font-size:21px;margin:0;line-height:1.2}
+.srv p{margin:0;color:var(--muted)}
+.srv ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:7px;font-size:15.5px}
+.srv li{padding-left:22px;position:relative}
+.srv li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--orange);transform:rotate(45deg)}
+
+.nohacemos{background:var(--deep);color:#E8EDF5}
+.nohacemos h2{color:#fff}.nohacemos .eti{color:#F2A26B}.nohacemos .lead{color:#B7C5DA}
+.nh{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.nh ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.nh li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.nh li svg{width:44px;height:44px;color:#F2A26B}
+.nh b{display:block;font:700 19px/1.25 'Archivo',sans-serif;color:#fff;margin-bottom:4px}
+.nh li span{color:#C3CFE0}
+@media(max-width:860px){.nh{grid-template-columns:1fr}}
+
+#como-trabajamos{background:var(--surface)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:start}
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:20px;counter-reset:p}
+.pasos li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;counter-increment:p}
+.pasos li::before{content:counter(p);width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:750 18px/1 'Archivo',sans-serif}
+.pasos b{display:block;font:700 19px/1.3 'Archivo',sans-serif;color:var(--navy-ink)}
+.pasos span{color:var(--muted)}
+.mock{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sombra)}
+.mk-cab{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 18px;background:var(--navy);color:#fff}
+.mk-cab b{font:750 18px/1 'Archivo',sans-serif}
+.mk-cab span{font-size:13.5px;background:rgba(255,255,255,.14);padding:5px 10px;border-radius:999px}
+.mk-cuerpo{padding:16px 18px;display:grid;gap:12px}
+.mk-cli{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:15px}
+.mk-cli b{color:var(--navy-ink)}
+.barra{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.barra i{display:block;height:100%;width:50%;background:var(--orange);border-radius:99px}
+.mk-t{width:100%;border-collapse:collapse;font-size:14.5px}
+.mk-t th{text-align:left;font-size:13px;color:var(--muted);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+.mk-t td{padding:9px 8px;border-bottom:1px solid var(--line)}
+.mk-t tr:last-child td{border-bottom:0}
+.mk-t td:nth-child(3){white-space:nowrap}
+.chip{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.chip.ok{background:var(--navy);color:#fff}
+.chip.va{background:var(--tint);color:var(--orange-ink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--orange) 45%,transparent)}
+.chip.pe{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
+.mk-av{display:grid;gap:8px}
+.mk-av div{display:flex;justify-content:space-between;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px}
+.mk-av em{font-style:normal;font-weight:700;color:var(--navy-ink);white-space:nowrap}
+.nota{font-size:13.5px;color:var(--muted);margin:10px 2px 0}
+.tres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(32px,5vw,56px)}
+.tres div{border-top:3px solid var(--navy);padding-top:14px}
+.tres h3{margin:0 0 6px;font-size:20px}
+.tres p{margin:0;color:var(--muted)}
+@media(max-width:900px){.ct,.tres{grid-template-columns:1fr}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .stack td{border:0;padding:0}.stack td:nth-child(2),.stack td:nth-child(3){font-size:13.5px;color:var(--muted)}.stack td:nth-child(4){grid-row:1;grid-column:2}}
+
+.direccion{background:#111214;color:#E8EDF5}
+.dir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dir img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.direccion h2{color:#fff}.direccion .eti{color:#F2A26B}
+.direccion p{color:#C9D3E2;font-size:17.5px}
+.socios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.socios div{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.04)}
+.socios b{display:block;font:700 18px/1.3 'Archivo',sans-serif;color:#fff}
+.socios span{color:#AEBBD0;font-size:15px}
+@media(max-width:860px){.dir{grid-template-columns:1fr}}
+@media(max-width:520px){.socios{grid-template-columns:1fr}}
+
+.deptos{display:grid;gap:clamp(30px,4vw,44px)}
+.depto h3{margin:0 0 14px;font-size:22px;display:flex;align-items:center;gap:12px}
+.depto h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.pers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,170px),1fr));gap:16px}
+.dir-g .pers{grid-template-columns:repeat(auto-fill,minmax(min(46%,240px),1fr))}
+.per{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.per img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#E2E3DF;transition:transform .35s}
+.per:hover img{transform:scale(1.04)}
+.per figcaption{padding:12px 14px 14px;display:grid;gap:2px;position:relative;background:var(--surface)}
+.per b{font-weight:700;line-height:1.25}
+.per span{color:var(--muted);font-size:14.5px;line-height:1.3}
+.per .ini{aspect-ratio:4/5;display:grid;place-items:center;background:linear-gradient(160deg,#2A4A80,#1F3864);color:#fff;font:750 44px/1 'Archivo',sans-serif;letter-spacing:.02em}
+
+#contacto{background:var(--surface)}
+.con{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.datos{display:grid;gap:16px;margin:26px 0 0}
+.datos div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.datos svg{width:40px;height:40px;padding:9px;border-radius:10px;background:var(--tint-azul);color:var(--navy-ink)}
+.datos b{display:block;color:var(--navy-ink)}
+.datos span{color:var(--muted)}
+form{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.fila{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px/1.4 'Public Sans',sans-serif;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px color-mix(in srgb,var(--navy) 22%,transparent)}
+.aviso{font-size:13.5px;color:var(--muted);margin:0}
+.msg{display:none;background:var(--tint-azul);border-radius:10px;padding:12px 14px;color:var(--navy-ink);font-weight:600}
+.msg.si{display:block}
+@media(max-width:860px){.con{grid-template-columns:1fr}}
+@media(max-width:520px){.fila{grid-template-columns:1fr}}
+
+.pie{background:var(--deep);color:#B7C5DA;padding:44px 0 30px;font-size:15px}
+.pie-in{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:28px}
+.pie b{color:#fff}.pie .wm b{color:#1F3864}
+.pie a{color:#DCE6F5;text-decoration:none}.pie a:hover{text-decoration:underline}
+.pie ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.pie .marca{width:max-content}
+.pie .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13.5px}
+@media(max-width:760px){.pie-in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="cab">
+  <div class="wrap cab-in">
+    <a class="marca" href="#inicio" aria-label="PROFASE, inicio">
+      <img src="signo.png" alt="" width="32" height="36">
+      <span class="wm"><b>PROFASE</b><small>Asesoría Contable, Legal y Fiscal</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#no-hacemos">Lo que no hacemos</a>
+      <a href="#como-trabajamos">Cómo trabajamos</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn" href="#contacto">Agenda una cita</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-txt">
+    <div>
+      <p class="eti">San Pedro Garza García, Nuevo León · desde 1990</p>
+      <h1>Certeza fiscal, legal y contable, con nombre y apellido.</h1>
+    </div>
+    <div>
+      <p class="lead">Llevamos la contabilidad, los impuestos, la nómina y la defensa fiscal de personas físicas y empresas de todo México, con los socios al frente y un equipo que puedes conocer.</p>
+      <div class="acc"><a class="btn" href="#contacto">Agenda una cita</a><a class="btn sec" href="#equipo">Conoce al equipo</a></div>
+    </div>
+  </div>
+  <figure class="wrap hero-foto">
+    <img src="foto-equipo-completo.jpg" width="2000" height="1333" alt="El equipo de PROFASE en la sala de juntas del despacho, con la vista de la ciudad detrás">
+    <figcaption class="hechos">
+      <div><b>Desde 1990</b><span>Fundado por el C.P. y Lic. Héctor Nava Ramos</span></div>
+      <div><b>Todo México</b><span>Personas físicas y morales</span></div>
+      <div><b>Socios al frente</b><span>Tratas directo con quien decide</span></div>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="band" id="quienes">
+  <div class="wrap">
+    <div class="tit">
+      <p class="eti">Quiénes somos</p>
+      <h2>Un despacho contable, fiscal y legal desde 1990</h2>
+      <p class="lead">Damos seguridad jurídica y aprovechamos los beneficios fiscales que la ley permite, con proactividad, certeza y resultados que se ven. Atendemos a personas físicas y morales de todo México desde San Pedro Garza García.</p>
+    </div>
+    <div class="grupo">
+      <article class="g-cabeza">
+        <span class="placa"><img src="signo.png" alt="Signo de PROFASE" width="54" height="60"></span>
+        <h3>PROFASE<br>Asesoría Contable, Legal y Fiscal</h3>
+        <p>Contadores, fiscalistas y abogados en el mismo despacho: tu contabilidad, tus impuestos, tu nómina y tu defensa ante el SAT, con un solo equipo que conoce tu historia.</p>
+        <blockquote>«Equilibrio y reingeniería, la clave de tu éxito fiscal.»</blockquote>
+      </article>
+      <div class="g-hijas">
+        <article class="g-card"><span class="g-nombre">Proactivos</span><p>Te avisamos lo que viene antes de que se vuelva un problema, no después.</p></article>
+        <article class="g-card"><span class="g-nombre">A la medida</span><p>Cada estrategia se diseña para tu caso y tu giro; no sale de un formato.</p></article>
+        <article class="g-card"><span class="g-nombre">Dentro de la ley</span><p>Todo lo que proponemos se puede sostener y defender ante la autoridad.</p></article>
+        <article class="g-card"><span class="g-nombre">Un solo equipo</span><p>Lo contable, lo fiscal y lo legal se hablan entre sí, porque están en la misma oficina.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="wrap">
+    <div class="tit">
+      <p class="eti">Servicios</p>
+      <h2>Lo que hacemos</h2>
+      <p class="lead">Para personas físicas y empresas, en todo México. Puedes contratarnos un servicio o dejarnos todo: contabilidad, impuestos, nómina y lo legal, con el mismo equipo.</p>
+    </div>
+    <div class="servicios">
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M4 17a3 3 0 0 1 3-3h11"/><path d="M8 8h6M8 11h4"/></svg></div>
+        <h3>Contabilidad</h3>
+        <p>Mensual y anual, para personas físicas y morales.</p>
+        <ul><li>Contabilidad de cada mes y cierre anual</li><li>Supervisión de la contabilidad que lleva tu propio equipo</li><li>Revisión exprés: lo que el SAT tiene de ti contra tus declaraciones</li><li>Reestructuración de contabilidades atrasadas</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg></div>
+        <h3>Impuestos</h3>
+        <p>Cálculo y presentación a tiempo, sin sorpresas.</p>
+        <ul><li>ISR, IVA e impuestos estatales</li><li>Declaraciones mensuales, informativas y anuales</li><li>Saldos a favor de IVA e ISR, gestionados ante el SAT</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14a5.5 5.5 0 0 1 3 5"/></svg></div>
+        <h3>Nóminas</h3>
+        <p>Tu nómina y tus obligaciones patronales en orden.</p>
+        <ul><li>Cálculo de nómina y recibos timbrados</li><li>Cuotas del IMSS y del INFONAVIT</li><li>Impuesto sobre nóminas</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+        <h3>Estrategia fiscal y legal</h3>
+        <p>Pagar lo justo, siempre dentro de la ley.</p>
+        <ul><li>Estrategias a la medida dentro del marco legal vigente</li><li>Consultoría fiscal y contable para tus decisiones</li><li>Si la autoridad cuestiona una estrategia PROFASE, la defensa no te cuesta</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Defensa fiscal</h3>
+        <p>Te acompañamos desde el primer requerimiento.</p>
+        <ul><li>Auditorías, revisiones, visitas y requerimientos del SAT</li><li>Recurso de revocación y juicio de nulidad ante el TFJA</li><li>Amparo y demás medios de defensa</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 16.5v-9h3.2a2.6 2.6 0 0 1 0 5.2H9.5M12.5 12.7l2.6 3.8"/></svg></div>
+        <h3>Registro de marcas</h3>
+        <p>Protege el nombre de tu negocio.</p>
+        <ul><li>Dictamen de viabilidad con búsqueda fonética y figurativa</li><li>Trámite completo ante el IMPI hasta el título</li><li>Seguimiento de notificaciones y plazos</li></ul>
+      </article>
+      <article class="srv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18M11 12v2h2v-2"/></svg></div>
+        <h3>Corporativo</h3>
+        <p>La parte legal de tu empresa, al día.</p>
+        <ul><li>Actas de asamblea y libro de registro de accionistas</li><li>Contratos comerciales</li><li>Asesoría preventiva corporativa, mercantil, civil y laboral</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band nohacemos" id="no-hacemos">
+  <div class="wrap nh">
+    <div>
+      <p class="eti">Lo que no hacemos</p>
+      <h2>Decir que no también es parte del servicio</h2>
+      <p class="lead">Hay cosas que nunca vas a ver en PROFASE. Te las decimos desde el principio, para que sepas con quién estás trabajando.</p>
+    </div>
+    <ul>
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="22" cy="22" r="15"/><path d="m11.5 11.5 21 21"/></svg>
+        <div><b>No vendemos esquemas ni atajos</b><span>Cada estrategia va dentro del marco legal vigente y documentada para poder defenderse. Si algo no se puede sostener ante el SAT, te lo decimos.</span></div></li>
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="22" cy="22" r="15"/><path d="m11.5 11.5 21 21"/></svg>
+        <div><b>No te dejamos solo si el SAT pregunta</b><span>Si la autoridad cuestiona un acto derivado de una estrategia PROFASE, la defensa la llevamos nosotros y no te cuesta.</span></div></li>
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="22" cy="22" r="15"/><path d="m11.5 11.5 21 21"/></svg>
+        <div><b>No llevamos lo que no es nuestra especialidad</b><span>Los litigios laborales, civiles, mercantiles o corporativos complejos los atendemos de la mano de despachos aliados especializados en cada materia.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="como-trabajamos">
+  <div class="wrap">
+    <div class="tit">
+      <p class="eti">Cómo trabajamos</p>
+      <h2>Por dentro, nada depende de la memoria de alguien</h2>
+      <p class="lead">Cada cliente vive en el CRM del despacho y cada obligación en el WorkFlow, con responsable y fecha. La dirección revisa el avance de todo el equipo durante el mes, no solo al cierre.</p>
+    </div>
+    <div class="ct">
+      <ol class="pasos">
+        <li><div><b>Revisamos dónde estás parado</b><span>Cruzamos lo que el SAT tiene de ti contra tus declaraciones y te decimos qué hay que corregir antes de empezar.</span></div></li>
+        <li><div><b>Abrimos tu WorkFlow</b><span>Cada mes contable se abre con todas tus actividades: contabilidad, impuestos y nóminas, cada una con su responsable y su fecha.</span></div></li>
+        <li><div><b>Cumplimos y te avisamos</b><span>Tu expediente, tus plazos y los avisos de tu buzón tributario quedan en el CRM de PROFASE; nada se pierde en una libreta ni en un correo.</span></div></li>
+        <li><div><b>Si el SAT pregunta, respondemos</b><span>Requerimientos, auditorías y juicios los lleva el área legal y fiscal del mismo despacho, con todo tu historial a la mano.</span></div></li>
+      </ol>
+      <div>
+        <div class="mock" role="img" aria-label="Ejemplo de la pantalla del WorkFlow con seis actividades de un mes">
+          <div class="mk-cab"><b>WorkFlow</b><span>Periodo: noviembre 2026</span></div>
+          <div class="mk-cuerpo">
+            <div class="mk-cli"><b>Comercializadora Ejemplo, S.A. de C.V.</b><span>3 de 6 terminadas</span></div>
+            <div class="barra"><i></i></div>
+            <table class="mk-t stack">
+              <thead><tr><th>Actividad</th><th>Área</th><th>Vence</th><th>Estatus</th></tr></thead>
+              <tbody>
+                <tr><td>Contabilidad del mes</td><td>Contabilidad</td><td>10 dic</td><td><span class="chip ok">Terminada</span></td></tr>
+                <tr><td>Cálculo de ISR e IVA</td><td>Fiscal</td><td>15 dic</td><td><span class="chip ok">Terminada</span></td></tr>
+                <tr><td>Nómina y cuotas IMSS</td><td>Nóminas</td><td>15 dic</td><td><span class="chip ok">Terminada</span></td></tr>
+                <tr><td>Impuesto sobre nóminas</td><td>Nóminas</td><td>17 dic</td><td><span class="chip va">En proceso</span></td></tr>
+                <tr><td>Contabilidad electrónica</td><td>Contabilidad</td><td>17 dic</td><td><span class="chip va">En proceso</span></td></tr>
+                <tr><td>DIOT</td><td>Fiscal</td><td>31 dic</td><td><span class="chip pe">Pendiente</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="mock" style="margin-top:14px" role="img" aria-label="Ejemplo de los avisos del expediente de un cliente en el CRM">
+          <div class="mk-cab"><b>CRM PROFASE</b><span>Tu expediente</span></div>
+          <div class="mk-cuerpo mk-av">
+            <div><span>Buzón tributario revisado</span><em>Hoy</em></div>
+            <div><span>Opinión de cumplimiento del SAT</span><em>Positiva</em></div>
+            <div><span>Marca «Ejemplo»: contestar al IMPI</span><em>Vence 15 ene</em></div>
+          </div>
+        </div>
+        <p class="nota">Pantallas ilustrativas con datos de ejemplo.</p>
+      </div>
+    </div>
+    <div class="tres">
+      <div><h3>WorkFlow</h3><p>El control de cada mes contable: todas las actividades de cada cliente, quién las hace y para cuándo. Lo que se atrasa se ve antes de que se vuelva un problema.</p></div>
+      <div><h3>CRM PROFASE</h3><p>El sistema propio del despacho: expediente de cada cliente, plazos ante el SAT y el IMPI, avisos del buzón tributario y seguimiento de cada asunto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band direccion" id="direccion">
+  <div class="wrap dir">
+    <img src="foto-direccion.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="C.P. y Lic. Héctor Nava Ramos y C.P. y Lic. Héctor Daniel Nava Serna">
+    <div>
+      <p class="eti">Dirección</p>
+      <h2>Un despacho familiar que da la cara desde 1990</h2>
+      <p>El C.P. y Lic. Héctor Nava Ramos fundó PROFASE en 1990. Hoy lo dirige junto con el C.P. y Lic. Héctor Daniel Nava Serna, que creció dentro del despacho. Los dos atienden directamente a los clientes: con nosotros, tratas con quien decide.</p>
+      <div class="socios">
+        <div><b>C.P. y Lic. Héctor Nava Ramos</b><span>Fundador y presidente</span></div>
+        <div><b>C.P. y Lic. Héctor Daniel Nava Serna</b><span>Director y socio, área legal y fiscal</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="equipo">
+  <div class="wrap">
+    <div class="tit">
+      <p class="eti">Equipo</p>
+      <h2>Las personas que te atienden</h2>
+      <p class="lead">Contadores, fiscalistas, abogados, nóminas y administración, por área. Detrás de cada declaración hay una persona de este equipo, y aquí la puedes conocer.</p>
+    </div>
+    <div class="deptos">
+    <div class="depto dir-g"><h3>Dirección</h3><div class="pers">
+      <figure class="per"><img src="equipo-hector-nava-ramos.jpg" width="480" height="600" alt="C.P. y Lic. Héctor Nava Ramos"><figcaption><b>C.P. y Lic. Héctor Nava Ramos</b><span>Fundador y presidente</span></figcaption></figure>
+      <figure class="per"><img src="equipo-hector-daniel-nava.jpg" width="480" height="600" alt="C.P. y Lic. Héctor Daniel Nava Serna"><figcaption><b>C.P. y Lic. Héctor Daniel Nava Serna</b><span>Director y socio, área legal y fiscal</span></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Control de calidad</h3><div class="pers">
+      <figure class="per"><img src="equipo-fernando-cadengo.jpg" width="480" height="600" loading="lazy" decoding="async" alt="C.P. Fernando Cadengo"><figcaption><b>C.P. Fernando Cadengo</b><span>Responsable de control de calidad</span></figcaption></figure>
+      <figure class="per"><img src="equipo-gabriel-cavazos.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Gabriel Cavazos"><figcaption><b>Gabriel Cavazos</b></figcaption></figure>
+      <figure class="per"><img src="equipo-elisa-mata.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Elisa Mata"><figcaption><b>Elisa Mata</b></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Fiscal</h3><div class="pers">
+      <figure class="per"><img src="equipo-francisco-rivera.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Francisco Rivera"><figcaption><b>Francisco Rivera</b><span>Gerente fiscal</span></figcaption></figure>
+      <figure class="per"><img src="equipo-liliana-lechuga.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Liliana Lechuga"><figcaption><b>Liliana Lechuga</b><span>Auxiliar fiscal</span></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Contabilidad</h3><div class="pers">
+      <figure class="per"><img src="equipo-fernando-barbosa.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Fernando Barbosa"><figcaption><b>Fernando Barbosa</b><span>Gerente contable</span></figcaption></figure>
+      <figure class="per"><img src="equipo-sebastian-sanchez.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Sebastián Sánchez"><figcaption><b>Sebastián Sánchez</b><span>Supervisor contable</span></figcaption></figure>
+      <figure class="per"><img src="equipo-felipe-hernandez.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Felipe Hernández"><figcaption><b>Felipe Hernández</b><span>Supervisor contable</span></figcaption></figure>
+      <figure class="per"><img src="equipo-salomon-perez.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Salomón Pérez"><figcaption><b>Salomón Pérez</b><span>Auxiliar contable</span></figcaption></figure>
+      <figure class="per"><img src="equipo-erick-macias.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Erick Macías"><figcaption><b>Erick Macías</b><span>Auxiliar contable</span></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Auditorías</h3><div class="pers">
+      <figure class="per"><img src="equipo-fernando-gutierrez.jpg" width="480" height="600" loading="lazy" decoding="async" alt="C.P.F. Fernando Gutiérrez"><figcaption><b>C.P.F. Fernando Gutiérrez</b><span>Gerente de auditorías</span></figcaption></figure>
+      <figure class="per"><img src="equipo-susana-flores.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Susana Flores"><figcaption><b>Susana Flores</b><span>Contadora jr.</span></figcaption></figure>
+      <figure class="per"><img src="equipo-daniela-castro.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Daniela Castro"><figcaption><b>Daniela Castro</b><span>Contadora jr.</span></figcaption></figure>
+      <figure class="per"><img src="equipo-johan-hernandez.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Johan Hernández"><figcaption><b>Johan Hernández</b><span>Contador jr.</span></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Nóminas</h3><div class="pers">
+      <figure class="per"><img src="equipo-alejandro-luna.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Alejandro Luna"><figcaption><b>Alejandro Luna</b><span>Gerente de nóminas</span></figcaption></figure>
+      <figure class="per"><img src="equipo-andrea-ojeda.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Andrea Reyna"><figcaption><b>Andrea Reyna</b></figcaption></figure>
+    </div></div>
+    <div class="depto"><h3>Administración</h3><div class="pers">
+      <figure class="per"><img src="equipo-eva-rangel.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Eva Rangel"><figcaption><b>Eva Rangel</b></figcaption></figure>
+      <figure class="per"><img src="equipo-monica-pedraza.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Mónica Pedraza"><figcaption><b>Mónica Pedraza</b></figcaption></figure>
+      <figure class="per"><img src="equipo-humberto-vega.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Humberto Vega"><figcaption><b>Humberto Vega</b></figcaption></figure>
+      <figure class="per"><img src="equipo-alfredo-arenas.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Alfredo Arenas"><figcaption><b>Alfredo Arenas</b></figcaption></figure>
+      <figure class="per"><img src="equipo-raul-escamilla.jpg" width="480" height="600" loading="lazy" decoding="async" alt="Raúl Escamilla"><figcaption><b>Raúl Escamilla</b></figcaption></figure>
+    </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contacto">
+  <div class="wrap con">
+    <div>
+      <p class="eti">Contacto</p>
+      <h2>Platiquemos</h2>
+      <p class="lead">Cuéntanos qué necesitas y te contacta un socio o el gerente del área.</p>
+      <div class="datos">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <p style="margin:0"><b>Oficinas</b><span>Av. Lázaro Cárdenas 1010, Col. Residencial San Agustín, 66260, San Pedro Garza García, N.L.</span></p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <p style="margin:0"><b>Teléfono</b><span><a href="tel:+528183425300">81 8342 5300</a></span></p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <p style="margin:0"><b>Correo</b><span><a href="mailto:contacto@profase.com.mx">contacto@profase.com.mx</a></span></p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <p style="margin:0"><b>Horario</b><span>Lunes a viernes, de 9:00 a 18:00</span></p></div>
+      </div>
+    </div>
+    <form id="forma" novalidate>
+      <div class="fila">
+        <label for="f-nombre">Nombre<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+        <label for="f-empresa">Empresa (opcional)<input id="f-empresa" name="empresa" autocomplete="organization"></label>
+      </div>
+      <div class="fila">
+        <label for="f-correo">Correo<input id="f-correo" name="correo" type="email" autocomplete="email" required></label>
+        <label for="f-tel">Teléfono<input id="f-tel" name="telefono" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="fila">
+        <label for="f-tipo">Eres<select id="f-tipo" name="tipo"><option>Persona física</option><option>Persona moral (empresa)</option></select></label>
+        <label for="f-serv">¿Qué necesitas?<select id="f-serv" name="servicio">
+          <option>Contabilidad</option><option>Impuestos</option><option>Nóminas</option><option>Estrategia fiscal y legal</option>
+          <option>Defensa fiscal</option><option>Registro de marca</option><option>Corporativo</option><option>Otro</option></select></label>
+      </div>
+      <label for="f-msg">Cuéntanos tu caso<textarea id="f-msg" name="mensaje" required></textarea></label>
+      <p class="aviso">Equilibrio Fiscal Pro Fase 27, S.A. de C.V. (PROFASE), con domicilio en Av. Lázaro Cárdenas 1010, Col. Residencial San Agustín, San Pedro Garza García, N.L., usa tus datos de contacto para atender tu solicitud y darte información de nuestros servicios. Puedes limitar su uso o ejercer tus derechos escribiendo a contacto@profase.com.mx. Consulta el <a href="aviso-de-privacidad.html">aviso de privacidad integral</a>.</p>
+      <button class="btn" type="submit">Enviar</button>
+      <p class="msg" id="f-ok" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie-in">
+    <div>
+      <a class="marca" href="#inicio" aria-label="PROFASE, inicio"><img src="signo.png" alt="" width="32" height="36"><span class="wm"><b>PROFASE</b><small>Asesoría Contable, Legal y Fiscal</small></span></a>
+      <p>San Pedro Garza García, Nuevo León, desde 1990.</p>
+    </div>
+    <div><b>El sitio</b><ul><li><a href="#quienes">Quiénes somos</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#como-trabajamos">Cómo trabajamos</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div><b>Contacto</b><ul><li><a href="tel:+528183425300">81 8342 5300</a></li><li><a href="mailto:contacto@profase.com.mx">contacto@profase.com.mx</a></li><li>Lunes a viernes, 9:00 a 18:00</li></ul></div>
+    <p class="legal">© 2026 PROFASE · Asesoría Contable, Legal y Fiscal · <a href="aviso-de-privacidad.html">Aviso de privacidad</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  // FORM_URL: la liga que recibe el formulario (Notificaciones del CRM y correo a contacto@). Mientras esté vacía, se abre el correo.
+  const FORM_URL='';
+  const forma=document.getElementById('forma'),ok=document.getElementById('f-ok');
+  const avisa=t=>{ok.textContent=t;ok.classList.add('si')};
+  forma.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(!forma.reportValidity())return;
+    const d=Object.fromEntries(new FormData(forma)),btn=forma.querySelector('button');
+    btn.disabled=true;
+    if(FORM_URL){
+      try{
+        const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...d,origen:'profase.com.mx'})});
+        if(r.ok){avisa('Gracias, ya recibimos tu mensaje. Te contactamos pronto.');forma.reset();return}
+      }catch(_){}
+    }
+    const cuerpo='Nombre: '+d.nombre+'\nEmpresa: '+(d.empresa||'')+'\nCorreo: '+d.correo+'\nTeléfono: '+d.telefono+'\nEres: '+d.tipo+'\nServicio: '+d.servicio+'\n\n'+d.mensaje;
+    location.href='mailto:contacto@profase.com.mx?subject='+encodeURIComponent('Contacto desde profase.com.mx: '+d.servicio)+'&body='+encodeURIComponent(cuerpo);
+    avisa('Se abrió tu correo con tus datos; solo dale enviar. Si no se abrió, escríbenos a contacto@profase.com.mx o llámanos al 81 8342 5300.');
+    btn.disabled=false;
+  });
+}
+</script>
+</body>
+</html>

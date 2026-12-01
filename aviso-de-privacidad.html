@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aviso de privacidad · PROFASE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+
+:root{color-scheme:light dark;
+  --bg:light-dark(#F4F6FA,#0C1729);--surface:light-dark(#FFFFFF,#13213A);--ink:light-dark(#14213A,#E8EDF5);
+  --muted:light-dark(#4A5872,#A9B5C9);--line:light-dark(#DCE2EB,#263653);--navy-ink:light-dark(#1F3864,#DCE6F5);
+  --tint:light-dark(#FBF0E7,#2B2018);--tint-azul:light-dark(#E9EEF6,#1B2C4B);--orange-ink:light-dark(#A64B0A,#F2A26B);
+  --navy:#1F3864;--deep:#0F1F38;--orange:#C65911;--orange-btn:#B4500E;--sombra:0 10px 30px rgba(15,35,70,.10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Public Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Archivo',system-ui,sans-serif;font-stretch:90%;color:var(--navy-ink);text-wrap:balance}
+img{display:block;max-width:100%}
+a{color:var(--orange-ink)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
+.band{padding:clamp(52px,7vw,100px) 0}
+.eti{margin:0 0 10px;font-weight:700;font-size:15px;color:var(--orange-ink)}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 14px}
+.lead{font-size:18px;color:var(--muted);max-width:700px;margin:0}
+.tit{margin-bottom:clamp(28px,4vw,44px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;border:0;
+  background:var(--orange-btn);color:#fff;font:700 16px/1 'Public Sans',sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn:hover{background:#9A440B}
+.btn.sec{background:transparent;color:var(--navy-ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.sec:hover{background:var(--tint-azul)}
+
+.boceto{background:var(--deep);color:#DCE6F5;font-size:13px;text-align:center;padding:7px 16px}
+.cab{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.cab-in{display:flex;align-items:center;gap:20px;min-height:70px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;background:#fff;border-radius:12px;padding:6px 10px 6px 6px;flex:none}
+.marca img{width:32px;height:36px}
+.wm b{display:block;font:700 22px/1 Arial,Helvetica,sans-serif;color:#1F3864;letter-spacing:.03em}
+.wm small{display:block;font-size:13px;line-height:1.2;color:#4A5872;margin-top:3px;font-weight:600}
+.menu{display:flex;gap:2px;margin-left:auto}
+.menu a{padding:11px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;flex:none}
+.menu a:hover{background:var(--tint);color:var(--orange-ink)}
+@media(max-width:940px){.cab-in{flex-wrap:wrap;gap:6px 12px;padding-block:8px}.cab .btn{margin-left:auto}
+  .menu{order:3;width:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}}
+@media(max-width:480px){.wm small{display:none}.cab .btn{padding:0 14px}}
+.pie{background:var(--deep);color:#B7C5DA;padding:44px 0 30px;font-size:15px}
+.pie-in{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:28px}
+.pie b{color:#fff}.pie .wm b{color:#1F3864}
+.pie a{color:#DCE6F5;text-decoration:none}.pie a:hover{text-decoration:underline}
+.pie ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.pie .marca{width:max-content}
+.pie .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13.5px}
+@media(max-width:760px){.pie-in{grid-template-columns:1fr}}
+.aviso{max-width:820px}
+.aviso h1{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0 0 10px}
+.aviso h2{font-size:22px;margin:34px 0 8px}
+.aviso p,.aviso li{max-width:70ch}
+.aviso ul{padding-left:20px;display:grid;gap:6px}
+.fecha{color:var(--muted);margin:0 0 26px}
+.caja{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+</style>
+</head>
+<body>
+<header class="cab">
+  <div class="wrap cab-in">
+    <a class="marca" href="index.html" aria-label="PROFASE, inicio">
+      <img src="signo.png" alt="" width="32" height="36">
+      <span class="wm"><b>PROFASE</b><small>Asesoría Contable, Legal y Fiscal</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones"><a href="index.html">Inicio</a><a href="index.html#contacto">Contacto</a></nav>
+  </div>
+</header>
+<main class="band">
+  <article class="wrap aviso">
+    <p class="eti">Aviso de privacidad integral</p>
+    <h1>Cómo cuidamos tus datos personales</h1>
+    <p class="fecha">Última actualización: 1 de diciembre de 2026</p>
+
+    <h2>Quién es responsable de tus datos</h2>
+    <div class="caja"><p style="margin:0">Equilibrio Fiscal Pro Fase 27, S.A. de C.V. («PROFASE»), con domicilio en Av. Lázaro Cárdenas 1010, Col. Residencial San Agustín, C.P. 66260, San Pedro Garza García, Nuevo León, México, es responsable del tratamiento de los datos personales que nos proporcionas, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p></div>
+
+    <h2>Qué datos usamos</h2>
+    <p>Por el formulario de contacto, el teléfono o el correo electrónico recabamos tu nombre, la empresa para la que trabajas, tu correo, tu teléfono, si eres persona física o moral, el servicio que te interesa y lo que nos cuentes de tu caso. No te pedimos datos personales sensibles; te pedimos no incluirlos en tu mensaje.</p>
+
+    <h2>Para qué los usamos</h2>
+    <p>Finalidades necesarias para atenderte:</p>
+    <ul>
+      <li>Contestar tu mensaje y darte la información que pediste sobre nuestros servicios.</li>
+      <li>Agendar una cita contigo y preparar una cotización.</li>
+      <li>En su caso, iniciar la relación de servicios profesionales que contrates.</li>
+    </ul>
+    <p>Finalidad adicional, que no es necesaria para atenderte: enviarte información sobre cambios fiscales y novedades del despacho. Si no quieres que usemos tus datos para esto, escríbenos a <a href="mailto:contacto@profase.com.mx">contacto@profase.com.mx</a> en cualquier momento y dejaremos de hacerlo.</p>
+
+    <h2>Con quién los compartimos</h2>
+    <p>No transferimos tus datos personales a terceros sin tu consentimiento, salvo en los casos en que la ley lo permite o lo exige una autoridad competente. Los proveedores que nos dan servicios de tecnología, como el correo electrónico y el alojamiento de este sitio, pueden tratarlos solo por cuenta nuestra y para las finalidades de este aviso.</p>
+
+    <h2>Cómo limitar su uso y ejercer tus derechos</h2>
+    <p>Tienes derecho a acceder a tus datos, rectificarlos, cancelarlos u oponerte a su uso (derechos ARCO), así como a revocar tu consentimiento y a limitar su uso o divulgación. Para hacerlo, escríbenos a <a href="mailto:contacto@profase.com.mx">contacto@profase.com.mx</a> con:</p>
+    <ul>
+      <li>Tu nombre y un medio para contestarte.</li>
+      <li>Una identificación tuya o, si lo haces por medio de un representante, el documento que acredite su representación.</li>
+      <li>La descripción clara de los datos y del derecho que quieres ejercer.</li>
+    </ul>
+    <p>Te contestaremos por el mismo medio dentro de los plazos que marca la ley.</p>
+
+    <h2>Cookies y tecnologías de rastreo</h2>
+    <p>Este sitio no usa cookies propias ni herramientas de rastreo publicitario. Para mostrar los tipos de letra se cargan desde Google Fonts, que recibe la dirección de internet de tu equipo para entregarlos.</p>
+
+    <h2>Cambios a este aviso</h2>
+    <p>Cualquier cambio a este aviso de privacidad lo publicaremos en esta misma página, con su fecha de actualización.</p>
+
+    <h2>Autoridad</h2>
+    <p>Si consideras que tu derecho a la protección de datos personales fue vulnerado, puedes acudir ante la Secretaría Anticorrupción y Buen Gobierno.</p>
+
+    <p style="margin-top:34px"><a class="btn sec" href="index.html">Regresar al inicio</a></p>
+  </article>
+</main>
+<footer class="pie">
+  <div class="wrap"><p class="legal" style="margin:0;border:0;padding:0">© 2026 PROFASE · Asesoría Contable, Legal y Fiscal · 81 8342 5300 · contacto@profase.com.mx</p></div>
+</footer>
+</body>
+</html>
