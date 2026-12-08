@@ -1,0 +1,25 @@
+name: tmp foto JLE
+on:
+  push:
+    branches: [tmp-foto-jle]
+permissions:
+  contents: write
+jobs:
+  baja:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tmp-foto-jle
+      - name: Bajar foto del sitio anterior
+        run: |
+          mkdir -p tmp
+          curl -fsSL -o tmp/jle-original.jpg "https://static.wixstatic.com/media/d218ab_963348a4a36547abbd5800254823d347~mv2.jpg"
+          file tmp/jle-original.jpg
+      - name: Guardar en la rama temporal
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add tmp/jle-original.jpg
+          git commit -m "tmp: foto original de José Luis Estrada"
+          git push origin HEAD:tmp-foto-jle
